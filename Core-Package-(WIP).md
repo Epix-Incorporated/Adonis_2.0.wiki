@@ -1,4 +1,3 @@
-# Core
 This package provides core system functionality essential to the functionality of server and client packages, including client-server communication and basic data handling, as well as the firing of certain system events which are used by other packages. 
 
 ## Server
