@@ -1,4 +1,3 @@
-# Utilities
 This package provides various utility methods used throughout the system by both server and client packages. 
 
 ## Special Objects
