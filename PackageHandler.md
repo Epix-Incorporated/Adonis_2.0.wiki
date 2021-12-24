@@ -1,4 +1,3 @@
-## PackageHandler
 The codebase for Adonis_2.0 is divided into what are called packages. The lowest level of the system is essentially just a package loader. At the core of this package-based approach is the *PackageHandler* module. This module is responsible for handling all aspects of package loading, including dependency resolution and initialization. 
 
 *PackageHandler* is used by both the server and the client as part of their loading process.
